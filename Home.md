@@ -4,9 +4,9 @@ Welcome to the *autographps-sdk* wiki! The wiki is currently under construction.
 * What is *autographps-sdk*?
 
 # Installation and usage
-* Installing
+* Installation instructions.
 
-* Feedback and contributing to autographps-sdk
+# Feedback and contributing to autographps-sdk
 
-* Command reference
-This is the command reference.
+# Command reference
+> This command reference is currently incomplete; several commands are not yet documented. Check back soon for updates as documentation is filled in.
